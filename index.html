@@ -166,6 +166,16 @@ legend{font-weight:600;font-size:1.08rem;padding:0;margin-bottom:14px}
 .dates li{padding:7px 13px;border-radius:99px;background:var(--moss);font-size:.9rem;font-weight:500}
 .price-card .btn{width:100%}
 
+/* dates and pricing */
+.dp{width:100%;border-collapse:collapse;margin:44px 0 22px}
+.dp th{text-align:left;font:600 .8rem var(--body);letter-spacing:.07em;text-transform:uppercase;color:#9FB0A7;padding:0 16px 14px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.dp td{padding:18px 16px 18px 0;border-bottom:1px solid rgba(255,255,255,.14);color:#E8EFE9}
+.dp th:last-child,.dp td:last-child{text-align:right;padding-right:0}
+.dp .dp-date{font-family:var(--display);font-size:1.3rem;color:#fff;white-space:nowrap}
+.dp-open{display:inline-block;padding:5px 13px;border-radius:99px;background:rgba(255,255,255,.13);font-size:.85rem;font-weight:500;color:#fff}
+.dp-note{font-size:.95rem;max-width:74ch;margin-bottom:30px}
+.dp-note a{color:#fff}
+
 /* team */
 .team{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px}
 .team img{aspect-ratio:4/5;width:100%;object-fit:cover;border-radius:12px;margin-bottom:18px;background:#1d3a2f}
@@ -222,6 +232,13 @@ footer p{max-width:86ch;margin-bottom:.8em}
 @media (max-width:560px){
   body{font-size:16px}
   .incl{columns:1}
+  .dp thead{display:none}
+  .dp tr{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+  .dp td{padding:0;border:0}
+  .dp .dp-date{grid-column:1;white-space:normal}
+  .dp td:last-child{grid-column:2;grid-row:1}
+  .dp td[data-label]{grid-column:1/-1;font-size:.98rem}
+  .dp td[data-label]::before{content:attr(data-label) ": ";color:#9FB0A7}
   .team,.steps{grid-template-columns:1fr}
   .form-card{padding:24px 20px}
   .mark span{display:none}
@@ -399,6 +416,30 @@ footer p{max-width:86ch;margin-bottom:.8em}
       </div>
     </div>
     <a class="btn btn-primary" href="#apply">Book a free call</a>
+  </div>
+</section>
+
+<section class="band band-dark" id="dates">
+  <div class="wrap">
+    <h2 style="color:#fff">Dates and pricing</h2>
+    <p class="lede" style="margin-top:18px">Every date is offered as a Standard Retreat or a Medicine Maker Retreat. Spaces are intentionally limited.</p>
+    <table class="dp">
+      <thead>
+        <tr><th scope="col">Dates</th><th scope="col">Standard Retreat</th><th scope="col">Medicine Maker Retreat</th><th scope="col">Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="dp-date">Dec 6 to 13, 2026</td><td data-label="Standard Retreat">From $3,850</td><td data-label="Medicine Maker Retreat">From $4,350</td><td><span class="dp-open">Open</span></td></tr>
+        <tr><td class="dp-date">Feb 6 to 13, 2027</td><td data-label="Standard Retreat">From $3,850</td><td data-label="Medicine Maker Retreat">From $4,350</td><td><span class="dp-open">Open</span></td></tr>
+        <tr><td class="dp-date">Mar 6 to 13, 2027</td><td data-label="Standard Retreat">From $3,850</td><td data-label="Medicine Maker Retreat">From $4,350</td><td><span class="dp-open">Open</span></td></tr>
+        <tr><td class="dp-date">Jun 12 to 19, 2027</td><td data-label="Standard Retreat">From $3,850</td><td data-label="Medicine Maker Retreat">From $4,350</td><td><span class="dp-open">Open</span></td></tr>
+        <tr><td class="dp-date">Jul 24 to 31, 2027</td><td data-label="Standard Retreat">From $3,850</td><td data-label="Medicine Maker Retreat">From $4,350</td><td><span class="dp-open">Open</span></td></tr>
+        <tr><td class="dp-date">Aug 21 to 28, 2027</td><td data-label="Standard Retreat">From $3,850</td><td data-label="Medicine Maker Retreat">From $4,350</td><td><span class="dp-open">Open</span></td></tr>
+        <tr><td class="dp-date">Sep 25 to Oct 2, 2027</td><td data-label="Standard Retreat">From $3,850</td><td data-label="Medicine Maker Retreat">From $4,350</td><td><span class="dp-open">Open</span></td></tr>
+        <tr><td class="dp-date">Dec 4 to 11, 2027</td><td data-label="Standard Retreat">From $3,850</td><td data-label="Medicine Maker Retreat">From $4,350</td><td><span class="dp-open">Open</span></td></tr>
+      </tbody>
+    </table>
+    <p class="dp-note">Rates are in US dollars per person for the full 7-night retreat. Shared rooms for guests traveling together and jacuzzi rooms are priced separately. See <a href="#retreat">rooms and what's included</a>.</p>
+    <a class="btn btn-primary" href="#apply">Check your fit</a>
   </div>
 </section>
 
